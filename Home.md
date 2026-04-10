@@ -7,6 +7,6 @@ Although I have no reason to think this will become mainstream, I have taken a l
 
 The idea was to make an app that from the start uses HTTPS, and encrypts the stored data. Other than the messages, the only personal data this app has is your e-mail, which in these early stages is not even being used (and therefore doesn't even need to be valid). 
 
-I hope you enjoy using the app, and please feel free to ask questions or contribute. Just make sure to follow the guidelines in the Readme or on this page.
+I hope you enjoy using the app, please feel free to ask questions or contribute. Just make sure to follow the guidelines in the Readme or on this page.
 
 Happy chatting!
