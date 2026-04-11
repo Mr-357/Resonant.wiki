@@ -11,7 +11,6 @@ Current status: MVP
 
 First major milestone plans:
 
-- Demo server
 - Image and/or file sending
 - User profile customization
 - Server profile customization
